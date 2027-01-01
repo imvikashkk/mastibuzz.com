@@ -1,38 +1,68 @@
-import type { Metadata, Viewport } from "next";
-import { Geist, Bebas_Neue } from "next/font/google";
-import "./globals.css";
+import type { Metadata } from 'next';
+import { Anton, Geist, Geist_Mono, Mukta, Poppins } from 'next/font/google';
+import CampaignTracker from '@/components/CampaignTracker';
+import { isTestEnv } from '@/lib/appEnv';
+import { activeGateway, GATEWAY_LABEL } from '@/lib/gateway';
+import { CSS_VARS } from '@/lib/brand';
+import './globals.css';
 
 const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+  variable: '--font-geist-sans',
+  subsets: ['latin'],
 });
 
-const bebas = Bebas_Neue({
-  variable: "--font-bebas",
-  weight: "400",
-  subsets: ["latin"],
+const geistMono = Geist_Mono({
+  variable: '--font-geist-mono',
+  subsets: ['latin'],
+});
+
+// Site look (everything outside /auth): Anton for poster-style headings, Poppins + Mukta for text
+const anton = Anton({
+  variable: '--font-anton',
+  weight: '400',
+  subsets: ['latin'],
+});
+
+const poppins = Poppins({
+  variable: '--font-poppins',
+  weight: ['400', '500', '600', '700', '800'],
+  subsets: ['latin'],
+});
+
+const mukta = Mukta({
+  variable: '--font-mukta',
+  weight: ['400', '600', '800'],
+  subsets: ['devanagari', 'latin'],
 });
 
 export const metadata: Metadata = {
-  title: "Masti Buzz — Coming Soon",
-  description:
-    "Masti Buzz is a new home for Originals, movies and web series in your language. Launching soon. A Zenz World product.",
-  openGraph: {
-    title: "Masti Buzz — Coming Soon",
-    description: "Entertainment ki nonstop Masti. Originals, movies and web series — launching soon.",
-    siteName: "Masti Buzz",
-    type: "website",
-  },
+  metadataBase: new URL('https://mastibuzz.com'),
+  title: 'Masti Buzz',
+  description: 'Entertainment ki nonstop Masti',
+  // Keep the test server out of search results
+  ...(isTestEnv && { robots: { index: false, follow: false } }),
 };
 
-export const viewport: Viewport = {
-  themeColor: "#07070a",
-};
-
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${bebas.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html
+      lang="en"
+      className={`${geistSans.variable} ${geistMono.variable} ${anton.variable} ${poppins.variable} ${mukta.variable} h-full antialiased`}
+      style={CSS_VARS}
+    >
+      <body className="min-h-full flex flex-col">
+        {isTestEnv && (
+          <div className="sticky top-0 z-[9999] bg-amber-400 py-1 text-center text-xs font-bold text-black">
+            TEST MODE: payments go to the {GATEWAY_LABEL[activeGateway()]} sandbox, no real money is charged
+          </div>
+        )}
+        {children}
+        <CampaignTracker />
+      </body>
     </html>
   );
 }

@@ -1,0 +1,165 @@
+{
+  "movies": [
+    {
+      "slug": "yeh-sali-aashqi",
+      "title": "Yeh Sali Aashqi",
+      "description": "Ek musical love story — jahan har dhun mein pyaar hai aur har khamoshi mein dard.",
+      "genre": "Romance",
+      "year": "2026",
+      "banner": "https://avhp.b-cdn.net/Yeh_Sali_Aashqi-Banner.png",
+      "poster": "https://avhp.b-cdn.net/Yeh_Sali_Aashqi-Poster.png",
+      "thumbnail": "https://avhp.b-cdn.net/Yeh_Sali_Aashqi-Banner.png",
+      "videoUrl": "https://vz-b93c7202-116.b-cdn.net/380a94e8-949f-42ea-a097-d8ab8fe23868/playlist.m3u8",
+      "featured": true
+    },
+    {
+      "slug": "pati-patni-aur-ex-girlfriend",
+      "title": "Pati Patni aur Ex Girlfriend",
+      "description": "Shaadi ke baad ex ki wapsi — ab ghar mein sukoon kam, hungama zyada.",
+      "genre": "Drama",
+      "year": "2026",
+      "banner": "https://avhp.b-cdn.net/Pati_Patni_aur_Ex_Girlfriend-Banner.png",
+      "poster": "https://avhp.b-cdn.net/Pati_Patni_aur_Ex_Girlfriend-Poster.png",
+      "thumbnail": "https://avhp.b-cdn.net/Pati_Patni_aur_Ex_Girlfriend-Banner.png",
+      "videoUrl": "https://vz-b93c7202-116.b-cdn.net/72a36c59-dc3f-4e53-85be-a5a26b794304/playlist.m3u8",
+      "featured": true
+    },
+    {
+      "slug": "haramkhor",
+      "title": "Haramkhor",
+      "description": "Desi masti, bina dar ke — jab niyat hi phisal jaye toh rokega kaun?",
+      "genre": "Drama",
+      "year": "2026",
+      "banner": "https://avhp.b-cdn.net/Haramkhor-Banner.png",
+      "poster": "https://avhp.b-cdn.net/Haramkhor-Poster.png",
+      "thumbnail": "https://avhp.b-cdn.net/Haramkhor-Banner.png",
+      "videoUrl": "https://vz-b93c7202-116.b-cdn.net/ae7c6f11-1d49-4904-95a2-3418a5eea2ab/playlist.m3u8",
+      "featured": true
+    },
+    {
+      "slug": "golmal",
+      "title": "Golmal",
+      "description": "Rishton mein aisa golmal ki sach aur jhooth ka farq hi mit gaya.",
+      "genre": "Drama",
+      "year": "2026",
+      "banner": "https://avhp.b-cdn.net/Golmal-Banner.png",
+      "poster": "https://avhp.b-cdn.net/Golmal-Poster.png",
+      "thumbnail": "https://avhp.b-cdn.net/Golmal-Banner.png",
+      "videoUrl": "https://vz-b93c7202-116.b-cdn.net/ae3e796a-6e4e-45d0-b58b-cf845349c0dd/playlist.m3u8",
+      "featured": true
+    },
+    {
+      "slug": "hookup-with-best-friend",
+      "title": "Hookup with Best Friend",
+      "description": "Ek raat, do dost — aur dosti phir kabhi pehle jaisi nahi rahi.",
+      "genre": "Romance",
+      "year": "2026",
+      "banner": "https://avhp.b-cdn.net/Hookup_with_Bestfriend-Banner.png",
+      "poster": "https://avhp.b-cdn.net/Hookup_with_Bestfriend-Poster.png",
+      "thumbnail": "https://avhp.b-cdn.net/Hookup_with_Bestfriend-Banner.png",
+      "videoUrl": "https://vz-b93c7202-116.b-cdn.net/101a4097-31bb-4ca9-b5ac-ec101616d52b/playlist.m3u8",
+      "featured": true
+    }
+  ],
+  "series": [
+    {
+      "slug": "teacher-se-attraction",
+      "title": "Teacher Se Attraction",
+      "description": "Pyaar, shiksha aur dil ki attraction — ek kahani jo classroom se aage nikal gayi.",
+      "genre": "Romance",
+      "year": "2026",
+      "banner": "https://avhp.b-cdn.net/Teacher_%20Se_Attraction-Banner.png",
+      "poster": "https://avhp.b-cdn.net/Teacher_Se_Attraction-Poster.png",
+      "thumbnail": "https://avhp.b-cdn.net/Teacher_%20Se_Attraction-Banner.png",
+      "episodes": [
+        {
+          "title": "Episode 1",
+          "thumbnail": "https://avhp.b-cdn.net/Teacher_%20Se_Attraction-Banner.png",
+          "videoUrl": "https://vz-b93c7202-116.b-cdn.net/50e93cf5-040a-433e-ac77-b8eabd101955/playlist.m3u8"
+        },
+        {
+          "title": "Episode 2",
+          "thumbnail": "https://avhp.b-cdn.net/Teacher_%20Se_Attraction-Banner.png",
+          "videoUrl": "https://vz-b93c7202-116.b-cdn.net/8d5de18c-bf41-477e-a850-04e84ed6bae3/playlist.m3u8"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "landlord-ki-beti-se-pyaar",
+      "title": "Landlord Ki Beti Se Pyaar",
+      "description": "Kiraye ka kamra tha, par dil landlord ki beti pe aa gaya.",
+      "genre": "Romance",
+      "year": "2026",
+      "banner": "https://avhp.b-cdn.net/Landlord_Ki_Beti_Se_Pyaar-Banner.png",
+      "poster": "https://avhp.b-cdn.net/Landlord_Ki_Beti_Se_Pyaar-Poster.png",
+      "thumbnail": "https://avhp.b-cdn.net/Landlord_Ki_Beti_Se_Pyaar-Banner.png",
+      "episodes": [
+        {
+          "title": "Episode 1",
+          "thumbnail": "https://avhp.b-cdn.net/Landlord_Ki_Beti_Se_Pyaar-Banner.png",
+          "videoUrl": "https://vz-b93c7202-116.b-cdn.net/c922fc69-1e18-40f1-b53b-6e5b02770f66/playlist.m3u8"
+        },
+        {
+          "title": "Episode 2",
+          "thumbnail": "https://avhp.b-cdn.net/Landlord_Ki_Beti_Se_Pyaar-Banner.png",
+          "videoUrl": "https://vz-b93c7202-116.b-cdn.net/a91b2172-c8fc-43be-a69e-b868944382c5/playlist.m3u8"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "lighter-ek-aag",
+      "title": "Lighter - Ek Aag",
+      "description": "Ek chingaari kaafi thi — phir jo aag lagi, usne sab kuch badal diya.",
+      "genre": "Drama",
+      "year": "2026",
+      "banner": "https://avhp.b-cdn.net/Lighter%20%E2%80%93%20Banner.png",
+      "poster": "https://avhp.b-cdn.net/Ligher%20-%20Poster.png",
+      "thumbnail": "https://avhp.b-cdn.net/Lighter%20%E2%80%93%20Banner.png",
+      "episodes": [
+        {
+          "title": "Episode 1",
+          "thumbnail": "https://avhp.b-cdn.net/Lighter%20%E2%80%93%20Banner.png",
+          "videoUrl": "https://vz-b93c7202-116.b-cdn.net/d76fba1f-a44a-4e9b-a256-30be55fcdd20/playlist.m3u8"
+        },
+        {
+          "title": "Episode 2",
+          "thumbnail": "https://avhp.b-cdn.net/Lighter%20%E2%80%93%20Banner.png",
+          "videoUrl": "https://vz-b93c7202-116.b-cdn.net/99b61a99-6881-4acc-8391-3dd88f8c9a93/playlist.m3u8"
+        }
+      ],
+      "featured": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Trending Now",
+      "subtitle": "Sabse zyada dekhe ja rahe — abhi isi waqt",
+      "slugs": [
+        "yeh-sali-aashqi",
+        "teacher-se-attraction",
+        "pati-patni-aur-ex-girlfriend",
+        "landlord-ki-beti-se-pyaar",
+        "haramkhor",
+        "golmal",
+        "hookup-with-best-friend",
+        "lighter-ek-aag"
+      ]
+    },
+    {
+      "title": "Late Night Specials",
+      "subtitle": "Jab sab so jaayein, tab dekhne waali kahaniyan",
+      "slugs": [
+        "lighter-ek-aag",
+        "hookup-with-best-friend",
+        "golmal",
+        "haramkhor",
+        "landlord-ki-beti-se-pyaar",
+        "pati-patni-aur-ex-girlfriend",
+        "teacher-se-attraction",
+        "yeh-sali-aashqi"
+      ]
+    }
+  ]
+}
