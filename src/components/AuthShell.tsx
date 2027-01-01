@@ -88,6 +88,7 @@ export function AuthStyles() {
         background-size: 200% auto;
         -webkit-background-clip: text; background-clip: text;
         -webkit-text-fill-color: transparent;
+        text-shadow: none;
         animation: kaShine 2.5s linear infinite;
         font-weight: 800;
       }
@@ -101,6 +102,7 @@ export function AuthStyles() {
         background: ${BTN_GRADIENT};
         background-size: 300% auto;
         color: ${BTN_TEXT} !important;
+        text-shadow: none !important; /* dark text on yellow */
         animation: kaShine 4s linear infinite, kaGlow 2.4s ease-in-out infinite;
       }
       .ka-btn:disabled { animation: none; }

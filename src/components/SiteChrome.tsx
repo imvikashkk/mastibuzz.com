@@ -16,6 +16,7 @@ export function Logo({ size = 28, className = '' }: { size?: number; className?:
           WebkitBackgroundClip: 'text',
           backgroundClip: 'text',
           color: 'transparent',
+          textShadow: 'none', // an inherited shadow would paint over the clipped fill
           filter: `drop-shadow(${size * 0.06}px ${size * 0.06}px 0 ${SHADOW})`,
         }}
       >
